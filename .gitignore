@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+cv/*.pdf
+
+# No se publican: hoja de vida (datos personales) y propuestas de diseño antiguas
+cv/
+propuestas-diseno/
