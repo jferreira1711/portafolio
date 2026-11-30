@@ -57,8 +57,8 @@ export const profile = {
   },
 
   /** URL pública del portafolio (para metadatos y enlaces para compartir). */
-  // TODO: escribe el dominio definitivo (p. ej. "https://tudominio.com"). Vacío = no se generan URLs absolutas para redes.
-  siteUrl: "",
+  // Dominio publicado en Netlify. Si compras un dominio propio, cámbialo aquí.
+  siteUrl: "https://sebastian-ferreira-dev.netlify.app",
 };
 
 export const mailto = (subject = "Proyecto") =>

@@ -29,7 +29,14 @@ export function getSeo(pathname: string): Seo {
     };
   }
   if (/^\/(en\/?)?$/.test(pathname)) {
-    return { lang, title: `${profile.name} - ${t.seoRole}`, description: t.seoHome, path: homePath(lang), indexable: true };
+    return {
+      lang,
+      title: `${profile.name} - ${t.seoRole}`,
+      description: t.seoHome,
+      path: homePath(lang),
+      image: "/og/portada.jpg",
+      indexable: true,
+    };
   }
   return { lang, title: `${t.notFound} - ${profile.shortName}`, description: t.seoHome, path: pathname, indexable: false };
 }
