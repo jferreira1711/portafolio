@@ -6,5 +6,5 @@ dist-ssr
 cv/*.pdf
 
 # No se publican: hoja de vida (datos personales) y propuestas de diseño antiguas
-cv/
+/cv/
 propuestas-diseno/

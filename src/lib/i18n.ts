@@ -114,7 +114,7 @@ const en: Ui = {
   theme: "Switch between light and dark mode",
   language: "Language",
   seeProjects: "View projects",
-  downloadCv: "Download CV",
+  downloadCv: "Download CV (Spanish)",
   portrait: "Portrait of",
   brief: "At a glance",
   examples: "Examples:",

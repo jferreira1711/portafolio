@@ -46,8 +46,8 @@ export const profile = {
   photo: "/images/profile.webp" as string | null,
 
   /** Ruta desde /public. null = el botón de CV no se muestra. */
-  // TODO: añade el CV en /public/cv/ y escribe la ruta, p. ej. "/cv/Juan-Sebastian-Ferreira-CV.pdf".
-  cv: null as string | null,
+  // Hoja de vida en PDF (se genera desde cv/cv-es.html y se copia a public/cv/).
+  cv: "/cv/Juan-Sebastian-Ferreira-CV.pdf" as string | null,
 
   contact: {
     email: "jsfpbarcelona@gmail.com",
